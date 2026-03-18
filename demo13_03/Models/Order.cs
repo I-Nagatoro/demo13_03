@@ -1,0 +1,27 @@
+﻿using System;
+using System.Collections.Generic;
+
+namespace demo13_03.Models;
+
+public partial class Order
+{
+    public int OrderId { get; set; }
+
+    public DateOnly DateOrder { get; set; }
+
+    public DateOnly DateDelivery { get; set; }
+
+    public int PvzId { get; set; }
+
+    public int UserId { get; set; }
+
+    public string Code { get; set; } = null!;
+
+    public string Status { get; set; } = null!;
+
+    public virtual ICollection<OrderProduct> OrderProducts { get; set; } = new List<OrderProduct>();
+
+    public virtual Pvz Pvz { get; set; } = null!;
+
+    public virtual User User { get; set; } = null!;
+}

@@ -1,0 +1,50 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        Height="450"
+        Width="800"
+        Icon="Assets/Icon.ico"
+        x:Class="demo13_03.MainWindow"
+        x:CompileBindings="False"
+        Title="Окно авторизации">
+    <StackPanel>
+        <StackPanel VerticalAlignment="Center"
+                    HorizontalAlignment="Center"
+                    Spacing="10"
+                    Orientation="Vertical">
+		        <TextBlock Text="Добро пожаловать!"
+                           FontSize="30"
+                           FontWeight="Bold"/>
+                <TextBlock Text="Login"
+                           Width="200"/>
+                <TextBox Watermark="Login"
+                         Width="200"
+                         HorizontalAlignment="Center"
+                         Text="{Binding Login}"/>
+                <TextBlock Text="Password"
+                           Width="200"/>
+                <TextBox Watermark="********"
+                         Width="200"
+                         HorizontalAlignment="Center"
+                         Text="{Binding Password}"/>
+                <Button Width="150"
+                        HorizontalContentAlignment="Center"
+                        HorizontalAlignment="Center"
+                        Content="Войти"
+                        Click="Enter_Click"/>
+                <Button Width="150"
+                        HorizontalContentAlignment="Center"
+                        HorizontalAlignment="Center"
+                        Content="Войти как гость"
+                        Click="Guest_Click"/>
+        </StackPanel>
+        <StackPanel Height="100"
+                    Margin="50">
+            <Image Width="100"
+                   Height="100"
+                   Source="Assets/Icon.png"/>
+        </StackPanel>
+    </StackPanel>
+</Window>

@@ -1,0 +1,112 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="900" d:DesignHeight="600"
+        Width="900"
+        Height="600"
+        Icon="Assets/Icon.ico"
+        x:Class="demo13_03.CatalogWindow"
+        x:CompileBindings="False"
+        Title="Каталог товаров">
+  <StackPanel>
+      <StackPanel Orientation="Horizontal"
+                  Spacing="10"
+                  Margin="10"
+                  HorizontalAlignment="Center">
+		  <ComboBox PlaceholderText="По кол-ву на складе"
+                    Width="200"
+                    Name="CountWHBox"
+                    SelectionChanged="CountWHBox_SelectionChanged">
+            <ComboBoxItem Content="По возрастанию"/>
+            <ComboBoxItem Content="По убыванию"/>
+          </ComboBox>
+		  <ComboBox Name="SupBox"
+                    Width="200"
+                    PlaceholderText="По поставщику"
+                    SelectionChanged="SupBox_SelectionChanged"/>
+      </StackPanel>
+      <TextBox Width="250"
+               HorizontalAlignment="Center"
+               Margin="0,5,0,10"
+               Watermark="Поиск..."
+               Name="SearchTxt"
+               KeyUp="Search_KeyUp"/>
+	  <ListBox ItemsSource="{Binding Products}"
+               Width="850"
+               Height="420"
+               CornerRadius="15"
+               Name="ProductList"
+               Background="Green">
+		  <ListBox.ItemTemplate>
+			  <DataTemplate>
+				  <DockPanel HorizontalSpacing="10">
+                          <Border DockPanel.Dock="Left"
+                                  BorderBrush="Black"
+                                  BorderThickness="2"
+                                  Width="105"
+                                  Height="105">
+                              <Image Width="100"
+                                     Height="100"
+                                     Source="{Binding Image}"
+                                     DockPanel.Dock="Left"/>
+                          </Border>
+
+                          <Border DockPanel.Dock="Right"
+                                  BorderBrush="Black"
+                                  BorderThickness="2">
+						    <TextBlock HorizontalAlignment="Right"
+                                       Width="100"
+                                       Text="{Binding Discount}"
+                                       TextAlignment="Center"
+                                       VerticalAlignment="Center"/>
+                          </Border>
+
+                          <Border BorderBrush="Black"
+                                  BorderThickness="2"
+                                  DockPanel.Dock="Top">
+						      <StackPanel Orientation="Vertical">
+							      <TextBlock>
+								      <Run Text="{Binding Category.CategoryName}"/>
+								      <Run Text=" | "/>
+								      <Run Text="{Binding ProductName.ProductName1}"/>
+                                  </TextBlock>
+                                  <TextBlock>
+								      <Run Text="Описание товара: "/>
+								      <Run Text="{Binding Description}"/>
+                                  </TextBlock>
+                                  <TextBlock>
+								      <Run Text="Производитель: "/>
+								      <Run Text="{Binding Manufacturer.ManufacturerName}"/>
+                                  </TextBlock>
+                                  <TextBlock>
+								      <Run Text="Поставщик: "/>
+								      <Run Text="{Binding Supplier.SupplierName}"/>
+                                  </TextBlock>
+                                  <TextBlock>
+								      <Run Text="Цена: "/>
+								      <Run Text="{Binding Cost}"/>
+                                  </TextBlock>
+                                  <TextBlock>
+								      <Run Text="Единица измерения: "/>
+								      <Run Text="{Binding Unit}"/>
+                                  </TextBlock>
+                                  <TextBlock>
+								      <Run Text="Кол-во на складе: "/>
+								      <Run Text="{Binding CountInWarehouse}"/>
+                                  </TextBlock>
+                              </StackPanel>
+                          </Border>
+
+                  </DockPanel>
+              </DataTemplate>
+          </ListBox.ItemTemplate>
+      </ListBox>
+      <StackPanel Margin="10"
+                  Spacing="10"
+                  HorizontalAlignment="Center">
+		  <Button Content="Выход"
+                  Click="Exit_Click"/>
+      </StackPanel>
+  </StackPanel>
+</Window>
