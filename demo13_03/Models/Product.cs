@@ -30,10 +30,13 @@ public partial class Product
 
     public string ImagePath { get; set; } = null!;
 
-    public Bitmap Image { get
+    public Bitmap Image
+    {
+        get
         {
             return new Bitmap(AppDomain.CurrentDomain.BaseDirectory + "/" + ImagePath);
-        } }
+        }
+    }
 
     public virtual Category Category { get; set; } = null!;
 

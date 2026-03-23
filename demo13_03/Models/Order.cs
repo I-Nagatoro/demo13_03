@@ -17,11 +17,13 @@ public partial class Order
 
     public string Code { get; set; } = null!;
 
-    public string Status { get; set; } = null!;
+    public int StatusId { get; set; }
 
     public virtual ICollection<OrderProduct> OrderProducts { get; set; } = new List<OrderProduct>();
 
     public virtual Pvz Pvz { get; set; } = null!;
+
+    public virtual Status Status { get; set; } = null!;
 
     public virtual User User { get; set; } = null!;
 }

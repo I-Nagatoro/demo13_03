@@ -31,21 +31,23 @@ public partial class DbContext1 : DbContext
 
     public virtual DbSet<Role> Roles { get; set; }
 
+    public virtual DbSet<Status> Statuses { get; set; }
+
     public virtual DbSet<Supplier> Suppliers { get; set; }
 
     public virtual DbSet<User> Users { get; set; }
 
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
 #warning To protect potentially sensitive information in your connection string, you should move it out of source code. You can avoid scaffolding the connection string by using the Name= syntax to read it from configuration - see https://go.microsoft.com/fwlink/?linkid=2131148. For more guidance on storing connection strings, see https://go.microsoft.com/fwlink/?LinkId=723263.
-        => optionsBuilder.UseNpgsql("Host=localhost;Port=5432;Username=postgres;Password=123;Database=db;");
+        => optionsBuilder.UseNpgsql("Host=localhost;Port=5432;Username=postgres; Password=123;Database=db;");
 
     protected override void OnModelCreating(ModelBuilder modelBuilder)
     {
         modelBuilder.Entity<Category>(entity =>
         {
-            entity.HasKey(e => e.CategoryId).HasName("categories_pk");
+            entity.HasKey(e => e.CategoryId).HasName("category_pk");
 
-            entity.ToTable("categories");
+            entity.ToTable("category");
 
             entity.Property(e => e.CategoryId)
                 .ValueGeneratedNever()
@@ -57,9 +59,9 @@ public partial class DbContext1 : DbContext
 
         modelBuilder.Entity<Manufacturer>(entity =>
         {
-            entity.HasKey(e => e.ManufacturerId).HasName("manufacturers_pk");
+            entity.HasKey(e => e.ManufacturerId).HasName("manufacturer_pk");
 
-            entity.ToTable("manufacturers");
+            entity.ToTable("manufacturer");
 
             entity.Property(e => e.ManufacturerId)
                 .ValueGeneratedNever()
@@ -84,14 +86,16 @@ public partial class DbContext1 : DbContext
             entity.Property(e => e.DateDelivery).HasColumnName("date_delivery");
             entity.Property(e => e.DateOrder).HasColumnName("date_order");
             entity.Property(e => e.PvzId).HasColumnName("pvz_id");
-            entity.Property(e => e.Status)
-                .HasColumnType("character varying")
-                .HasColumnName("status");
+            entity.Property(e => e.StatusId).HasColumnName("status_id");
             entity.Property(e => e.UserId).HasColumnName("user_id");
 
             entity.HasOne(d => d.Pvz).WithMany(p => p.Orders)
                 .HasForeignKey(d => d.PvzId)
                 .HasConstraintName("orders_pvz_fk");
+
+            entity.HasOne(d => d.Status).WithMany(p => p.Orders)
+                .HasForeignKey(d => d.StatusId)
+                .HasConstraintName("orders_statuses_fk");
 
             entity.HasOne(d => d.User).WithMany(p => p.Orders)
                 .HasForeignKey(d => d.UserId)
@@ -117,14 +121,14 @@ public partial class DbContext1 : DbContext
 
             entity.HasOne(d => d.Product).WithMany(p => p.OrderProducts)
                 .HasForeignKey(d => d.ProductId)
-                .HasConstraintName("order_products_products_fk");
+                .HasConstraintName("order_products_product_fk");
         });
 
         modelBuilder.Entity<Product>(entity =>
         {
-            entity.HasKey(e => e.ProductId).HasName("products_pk");
+            entity.HasKey(e => e.ProductId).HasName("product_pk");
 
-            entity.ToTable("products");
+            entity.ToTable("product");
 
             entity.Property(e => e.ProductId)
                 .ValueGeneratedNever()
@@ -151,19 +155,19 @@ public partial class DbContext1 : DbContext
 
             entity.HasOne(d => d.Category).WithMany(p => p.Products)
                 .HasForeignKey(d => d.CategoryId)
-                .HasConstraintName("products_categories_fk");
+                .HasConstraintName("product_category_fk");
 
             entity.HasOne(d => d.Manufacturer).WithMany(p => p.Products)
                 .HasForeignKey(d => d.ManufacturerId)
-                .HasConstraintName("products_manufacturers_fk");
+                .HasConstraintName("product_manufacturer_fk");
 
             entity.HasOne(d => d.ProductName).WithMany(p => p.Products)
                 .HasForeignKey(d => d.ProductNameId)
-                .HasConstraintName("products_product_names_fk");
+                .HasConstraintName("product_product_names_fk");
 
             entity.HasOne(d => d.Supplier).WithMany(p => p.Products)
                 .HasForeignKey(d => d.SupplierId)
-                .HasConstraintName("products_suppliers_fk");
+                .HasConstraintName("product_supplier_fk");
         });
 
         modelBuilder.Entity<ProductName>(entity =>
@@ -208,11 +212,25 @@ public partial class DbContext1 : DbContext
                 .HasColumnName("role_name");
         });
 
+        modelBuilder.Entity<Status>(entity =>
+        {
+            entity.HasKey(e => e.StatusId).HasName("statuses_pk");
+
+            entity.ToTable("statuses");
+
+            entity.Property(e => e.StatusId)
+                .ValueGeneratedNever()
+                .HasColumnName("status_id");
+            entity.Property(e => e.StatusName)
+                .HasColumnType("character varying")
+                .HasColumnName("status_name");
+        });
+
         modelBuilder.Entity<Supplier>(entity =>
         {
-            entity.HasKey(e => e.SupplierId).HasName("suppliers_pk");
+            entity.HasKey(e => e.SupplierId).HasName("supplier_pk");
 
-            entity.ToTable("suppliers");
+            entity.ToTable("supplier");
 
             entity.Property(e => e.SupplierId)
                 .ValueGeneratedNever()

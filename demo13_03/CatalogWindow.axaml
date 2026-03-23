@@ -25,6 +25,7 @@
                     Width="200"
                     PlaceholderText="По поставщику"
                     SelectionChanged="SupBox_SelectionChanged"/>
+          <TextBlock Name="usernameTxt"/>
       </StackPanel>
       <TextBox Width="250"
                HorizontalAlignment="Center"
@@ -37,7 +38,7 @@
                Height="420"
                CornerRadius="15"
                Name="ProductList"
-               Background="Green">
+               SelectionChanged="ListSelectChanged">
 		  <ListBox.ItemTemplate>
 			  <DataTemplate>
 				  <DockPanel HorizontalSpacing="10">
@@ -64,7 +65,8 @@
 
                           <Border BorderBrush="Black"
                                   BorderThickness="2"
-                                  DockPanel.Dock="Top">
+                                  DockPanel.Dock="Top"
+                                  Padding="5">
 						      <StackPanel Orientation="Vertical">
 							      <TextBlock>
 								      <Run Text="{Binding Category.CategoryName}"/>
@@ -104,7 +106,12 @@
       </ListBox>
       <StackPanel Margin="10"
                   Spacing="10"
+                  Orientation="Horizontal"
                   HorizontalAlignment="Center">
+          <Button Content="Заказы"
+                  Click="OrderClick"/>
+          <Button Content="Добавить товар"
+                  Click="Add_Product"/>
 		  <Button Content="Выход"
                   Click="Exit_Click"/>
       </StackPanel>

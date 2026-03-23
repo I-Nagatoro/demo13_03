@@ -1,10 +1,28 @@
 <Application xmlns="https://github.com/avaloniaui"
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              x:Class="demo13_03.App"
-             RequestedThemeVariant="Default">
+             RequestedThemeVariant="Light">
              <!-- "Default" ThemeVariant follows system theme variant. "Dark" or "Light" are other available options. -->
 
     <Application.Styles>
+        <Style Selector="TextBlock">
+            <Setter Property="FontFamily" Value="Times New Roman"/>
+        </Style>
+        <Style Selector="TextBox">
+            <Setter Property="FontFamily" Value="Times New Roman"/>
+        </Style>
+
+        <Style Selector="Button">
+			<Setter Property="Background" Value="#00FA9A"/>
+            <Setter Property="FontFamily" Value="Times New Roman"/>
+        </Style>
+        <Style Selector="ListBox">
+			<Setter Property="FontFamily" Value="Times New Roman"/>
+            <Setter Property="Background" Value="#7FFF00"/>
+        </Style>
+        <Style Selector="ComboBox">
+			<Setter Property="FontFamily" Value="Times New Roman"/>
+        </Style>
         <FluentTheme />
     </Application.Styles>
 </Application>

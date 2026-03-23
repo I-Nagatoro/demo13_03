@@ -37,4 +37,14 @@
     </PackageReference>
     <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.1" />
   </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Models\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="AddOrEditWindow.axaml.cs">
+      <DependentUpon>AddOrEditWindow.axaml</DependentUpon>
+    </Compile>
+  </ItemGroup>
 </Project>

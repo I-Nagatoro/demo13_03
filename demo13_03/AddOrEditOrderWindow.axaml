@@ -1,0 +1,54 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="320" d:DesignHeight="310"
+        Width="320"
+        Height="310"
+        x:Class="demo13_03.AddOrEditOrderWindow"
+        x:CompileBindings="False"
+        Icon="Assets/Icon.png"
+        Title="Окно добавления/редактирования заказа">
+  <StackPanel Margin="10" HorizontalAlignment="Left"
+              Spacing="5">
+      <TextBlock Text="Статус заказа"/>
+      <ComboBox Width="300"
+                Name="StatusBox"
+                ItemsSource="{Binding Statuses}"
+                SelectedValue="{Binding Order.StatusId}"
+                SelectedValueBinding="{Binding StatusId}"
+                DisplayMemberBinding="{Binding StatusName}"/>
+      <TextBlock Text="Адрес ПВЗ"/>
+      <ComboBox Width="300"
+                Name="PvzBox"
+                ItemsSource="{Binding Pvzs}"
+                SelectedValue="{Binding Order.PvzId}"
+                SelectedValueBinding="{Binding PvzId}"
+                DisplayMemberBinding="{Binding PvzAddress}"/>
+      <TextBlock Text="Дата заказа"/>
+      <DatePicker Name="DateOrder"
+                  SelectedDate="{Binding $parent[Window].DateOrderPicker, Mode=TwoWay}"
+                  Width="300"/>
+      <TextBlock Text="Дата доставки"/>
+      <DatePicker Name="DateDelivery"
+                  Width="300"
+                  SelectedDate="{Binding $parent[Window].DateDeliveryPicker, Mode=TwoWay}"/>
+      <StackPanel Orientation="Horizontal"
+                  HorizontalAlignment="Center"
+                  Spacing="5">
+          <Button Content="Сохранить" 
+                  Width="90"
+                  HorizontalContentAlignment="Center"
+                  Click="SaveClick"/>
+          <Button Content="Удалить"
+                  Width="90"
+                  HorizontalContentAlignment="Center"
+                  Click="DeleteClick"/>
+      </StackPanel>
+      <Button Content="Назад"
+              HorizontalAlignment="Center"
+              Width="90"
+              HorizontalContentAlignment="Center"
+              Click="BackClick"/>
+  </StackPanel>
+</Window>

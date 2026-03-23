@@ -1,0 +1,105 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="445" d:DesignHeight="535"
+        Icon="Assets/Icon.png"
+        Height="535"
+        Width="445"
+        x:Class="demo13_03.AddOrEditWindow"
+        x:CompileBindings="False"
+        Title="Добавление/редактирование товара">
+  <StackPanel Orientation="Horizontal" >
+	  <StackPanel Spacing="5"
+                  Margin="15">
+          <Border BorderBrush="Black"
+                  BorderThickness="2"
+                  Width="200"
+                  Height="200">
+		    <Image Name="ProductImage"
+                   Source="{Binding Image}"
+                   Width="200"
+                   Height="200"/>
+          </Border>
+          <Button Content="Изменить изображение"
+                  HorizontalAlignment="Center"
+                  HorizontalContentAlignment="Center"
+                  Click="EditImage"
+                  Margin="0,10,0,10"/>
+          <TextBlock Text="Наименование товара"/>
+          <ComboBox Width="200"
+                    SelectedValue="{Binding ProductNameId}"
+                    SelectedValueBinding="{Binding ProductNameId}"
+                    DisplayMemberBinding="{Binding ProductName1}"
+                    Name="ProductNameBox"/>
+          <TextBlock Text="Категория товара"/>
+          <ComboBox Width="200"
+                    Name="CategoryBox"
+                    SelectedValue="{Binding CategoryId}"
+                    SelectedValueBinding="{Binding CategoryId}"
+                    DisplayMemberBinding="{Binding CategoryName}"/>
+          <TextBlock Text="Описание"/>
+          <TextBox Width="200"
+                   Height="50"
+                   TextWrapping="Wrap"
+                   Name="DescriptionTxt"
+                   Text="{Binding Description}"/>
+          <TextBlock Text="ID продукта"
+                     Name="IdLabel"
+                     IsVisible="False"/>
+          <TextBox Width="200"
+                   Name="IdTxt"
+                   IsEnabled="False"
+                   IsVisible="False"
+                   Text="{Binding ProductId}"/>
+
+
+      </StackPanel>
+      <StackPanel Margin="0,15,0,0"
+                  Spacing="6.3">
+          <TextBlock Text="Артикул"/>
+          <TextBox Width="200"
+                   Name="ArticleTxt"
+                   Text="{Binding Article}"/>
+		  <TextBlock Text="Производитель"/>
+          <ComboBox Width="200"
+                    SelectedValue="{Binding ManufacturerId}"
+                    SelectedValueBinding="{Binding ManufacturerId}"
+                    DisplayMemberBinding="{Binding ManufacturerName}"
+                    Name="ManufacturerBox"/>
+		  <TextBlock Text="Поставщик"/>
+          <ComboBox Width="200"
+                    SelectedValue="{Binding SupplierId}"
+                    SelectedValueBinding="{Binding SupplierId}"
+                    DisplayMemberBinding="{Binding SupplierName}"
+                    Name="SupplierBox"/>
+          <TextBlock Text="Цена"/>
+          <TextBox Width="200"
+                   Text="{Binding Cost}"
+                   Name="CostTxt"/>
+          <TextBlock Text="Ед. измерения"/>
+          <TextBox Width="200"
+                   Text="{Binding Unit}"
+                   Name="UnitTxt"/>
+          <TextBlock Text="Кол-во на складе"/>
+          <TextBox Width="200"
+                   Text="{Binding CountInWarehouse}"
+                   Name="CountTxt"/>
+          <TextBlock Text="Действующая скидка"/>
+          <TextBox Width="200"
+                   Text="{Binding Discount}"
+                   Name="DiscountTxt"/>
+          <StackPanel Margin="0,10,0,0"
+                      Spacing="10">
+              <Button Content="Добавить/редактировать товар"
+                      HorizontalContentAlignment="Center"
+                      HorizontalAlignment="Center"
+                      Click="AddOrEditClick"/>
+              <Button Content="Отменить изменения"
+                      HorizontalAlignment="Center"
+                      HorizontalContentAlignment="Center"
+                      Click="BackClick"/>
+          </StackPanel>
+      </StackPanel>
+  </StackPanel>
+</Window>

@@ -165,6 +165,7 @@ C:\Users\sokol\source\repos\demo13_03\demo13_03\obj\Debug\net10.0\demo13_03.Gene
 C:\Users\sokol\source\repos\demo13_03\demo13_03\obj\Debug\net10.0\demo13_03.AssemblyInfoInputs.cache
 C:\Users\sokol\source\repos\demo13_03\demo13_03\obj\Debug\net10.0\demo13_03.AssemblyInfo.cs
 C:\Users\sokol\source\repos\demo13_03\demo13_03\obj\Debug\net10.0\demo13_03.csproj.CoreCompileInputs.cache
+C:\Users\sokol\source\repos\demo13_03\demo13_03\obj\Debug\net10.0\demo13_03.sourcelink.json
 C:\Users\sokol\source\repos\demo13_03\demo13_03\obj\Debug\net10.0\demo13_03.csproj.Up2Date
 C:\Users\sokol\source\repos\demo13_03\demo13_03\obj\Debug\net10.0\demo13_03.dll
 C:\Users\sokol\source\repos\demo13_03\demo13_03\obj\Debug\net10.0\refint\demo13_03.dll

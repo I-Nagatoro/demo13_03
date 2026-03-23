@@ -4,6 +4,7 @@ using Avalonia.Markup.Xaml;
 using demo13_03.Models;
 using Microsoft.EntityFrameworkCore;
 using System.Collections.Generic;
+using System.ComponentModel.DataAnnotations;
 using System.Linq;
 using System.Security.Cryptography.X509Certificates;
 
@@ -13,6 +14,7 @@ public partial class CatalogWindow : Window
 {
     public List<Product> _products;
     public List<Product> listForSort;
+    User _user;
     public CatalogWindow()
     {
         InitializeComponent();
@@ -35,6 +37,8 @@ public partial class CatalogWindow : Window
                                        .Include(x => x.ProductName).ToList();
 
         DataContext = new { Products = _products };
+        usernameTxt.Text = user.Fio;
+        _user = user;
         LoadSuppliers();
     }
 
@@ -107,7 +111,7 @@ public partial class CatalogWindow : Window
         var search = SearchTxt.Text?.ToLower() ?? "";
         if (!string.IsNullOrEmpty(search))
         {
-            products = products.Where(x => 
+            products = products.Where(x =>
                     x.Article.ToLower().Contains(search) ||
                     x.ProductName.ProductName1.ToLower().Contains(search) ||
                     x.Unit.ToLower().Contains(search) ||
@@ -118,5 +122,31 @@ public partial class CatalogWindow : Window
                 ).ToList();
         }
         ProductList.ItemsSource = products;
+    }
+
+    private void Add_Product(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
+    {
+        var newProduct = new Product
+        {
+            ImagePath = "images/picture.png"
+        };
+        var win = new AddOrEditWindow(_user, newProduct);
+        win.Show();
+        Close();
+    }
+
+    private void ListSelectChanged(object? sender, SelectionChangedEventArgs e)
+    {
+        var select = ProductList.SelectedItem as Product;
+        var win = new AddOrEditWindow(_user, select);
+        win.Show();
+        Close();
+    }
+
+    private void OrderClick(object? sender, Avalonia.Interactivity.RoutedEventArgs e)
+    {
+        var win = new OrderWindow(_user);
+        win.Show();
+        Close();
     }
 }
