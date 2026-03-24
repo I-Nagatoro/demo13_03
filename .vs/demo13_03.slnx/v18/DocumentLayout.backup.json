@@ -3,36 +3,20 @@
   "WorkspaceRootPath": "C:\\Users\\sokol\\source\\repos\\demo13_03\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|c:\\users\\sokol\\source\\repos\\demo13_03\\demo13_03\\addoreditorderwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|solutionrelative:demo13_03\\addoreditorderwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|c:\\users\\sokol\\source\\repos\\demo13_03\\demo13_03\\addoreditorderwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
       "RelativeMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|solutionrelative:demo13_03\\addoreditorderwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|c:\\users\\sokol\\source\\repos\\demo13_03\\demo13_03\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|solutionrelative:demo13_03\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|c:\\users\\sokol\\source\\repos\\demo13_03\\demo13_03\\orderwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|solutionrelative:demo13_03\\orderwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|c:\\users\\sokol\\source\\repos\\demo13_03\\demo13_03\\addoreditorderwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|solutionrelative:demo13_03\\addoreditorderwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|c:\\users\\sokol\\source\\repos\\demo13_03\\demo13_03\\orderwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
       "RelativeMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|solutionrelative:demo13_03\\orderwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|c:\\users\\sokol\\source\\repos\\demo13_03\\demo13_03\\catalogwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
-      "RelativeMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|solutionrelative:demo13_03\\catalogwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|c:\\users\\sokol\\source\\repos\\demo13_03\\demo13_03\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
-      "RelativeMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|solutionrelative:demo13_03\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|c:\\users\\sokol\\source\\repos\\demo13_03\\demo13_03\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|solutionrelative:demo13_03\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|c:\\users\\sokol\\source\\repos\\demo13_03\\demo13_03\\orderwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|solutionrelative:demo13_03\\orderwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|c:\\users\\sokol\\source\\repos\\demo13_03\\demo13_03\\addoreditwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -43,12 +27,28 @@
       "RelativeMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|solutionrelative:demo13_03\\addoreditwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|c:\\users\\sokol\\source\\repos\\demo13_03\\demo13_03\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|solutionrelative:demo13_03\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|c:\\users\\sokol\\source\\repos\\demo13_03\\demo13_03\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|solutionrelative:demo13_03\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|c:\\users\\sokol\\source\\repos\\demo13_03\\demo13_03\\catalogwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|solutionrelative:demo13_03\\catalogwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|c:\\users\\sokol\\source\\repos\\demo13_03\\demo13_03\\catalogwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|solutionrelative:demo13_03\\catalogwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|c:\\users\\sokol\\source\\repos\\demo13_03\\demo13_03\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|solutionrelative:demo13_03\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|c:\\users\\sokol\\source\\repos\\demo13_03\\demo13_03\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|solutionrelative:demo13_03\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|c:\\users\\sokol\\source\\repos\\demo13_03\\demo13_03\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|solutionrelative:demo13_03\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A6DC2773-635D-A002-3552-FFAB8B9ECBBF}|demo13_03\\demo13_03.csproj|c:\\users\\sokol\\source\\repos\\demo13_03\\demo13_03\\models\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -75,94 +75,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "User.cs",
-              "DocumentMoniker": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\Models\\User.cs",
-              "RelativeDocumentMoniker": "demo13_03\\Models\\User.cs",
-              "ToolTip": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\Models\\User.cs",
-              "RelativeToolTip": "demo13_03\\Models\\User.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T22:35:00.445Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "AddOrEditWindow.axaml",
-              "DocumentMoniker": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\AddOrEditWindow.axaml",
-              "RelativeDocumentMoniker": "demo13_03\\AddOrEditWindow.axaml",
-              "ToolTip": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\AddOrEditWindow.axaml",
-              "RelativeToolTip": "demo13_03\\AddOrEditWindow.axaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-23T20:06:35.414Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "OrderWindow.axaml.cs",
-              "DocumentMoniker": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\OrderWindow.axaml.cs",
-              "RelativeDocumentMoniker": "demo13_03\\OrderWindow.axaml.cs",
-              "ToolTip": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\OrderWindow.axaml.cs",
-              "RelativeToolTip": "demo13_03\\OrderWindow.axaml.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAwwDoAAAA4AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T20:06:13.668Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "AddOrEditWindow.axaml.cs",
-              "DocumentMoniker": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\AddOrEditWindow.axaml.cs",
-              "RelativeDocumentMoniker": "demo13_03\\AddOrEditWindow.axaml.cs",
-              "ToolTip": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\AddOrEditWindow.axaml.cs",
-              "RelativeToolTip": "demo13_03\\AddOrEditWindow.axaml.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAxwDUAAABGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T20:05:13.553Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "AddOrEditOrderWindow.axaml",
-              "DocumentMoniker": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\AddOrEditOrderWindow.axaml",
-              "RelativeDocumentMoniker": "demo13_03\\AddOrEditOrderWindow.axaml",
-              "ToolTip": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\AddOrEditOrderWindow.axaml",
-              "RelativeToolTip": "demo13_03\\AddOrEditOrderWindow.axaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-23T20:28:58.902Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "AddOrEditOrderWindow.axaml.cs",
-              "DocumentMoniker": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\AddOrEditOrderWindow.axaml.cs",
-              "RelativeDocumentMoniker": "demo13_03\\AddOrEditOrderWindow.axaml.cs",
-              "ToolTip": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\AddOrEditOrderWindow.axaml.cs",
-              "RelativeToolTip": "demo13_03\\AddOrEditOrderWindow.axaml.cs",
-              "ViewState": "AgIAABoAAAAAAAAAAAAawCYAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T20:28:58.732Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "CatalogWindow.axaml",
-              "DocumentMoniker": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\CatalogWindow.axaml",
-              "RelativeDocumentMoniker": "demo13_03\\CatalogWindow.axaml",
-              "ToolTip": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\CatalogWindow.axaml",
-              "RelativeToolTip": "demo13_03\\CatalogWindow.axaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-03-23T20:10:08.222Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
               "Title": "OrderWindow.axaml",
               "DocumentMoniker": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\OrderWindow.axaml",
               "RelativeDocumentMoniker": "demo13_03\\OrderWindow.axaml",
@@ -186,13 +98,76 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 5,
+              "Title": "AddOrEditWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\AddOrEditWindow.axaml",
+              "RelativeDocumentMoniker": "demo13_03\\AddOrEditWindow.axaml",
+              "ToolTip": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\AddOrEditWindow.axaml",
+              "RelativeToolTip": "demo13_03\\AddOrEditWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-23T20:06:35.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddOrEditWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\AddOrEditWindow.axaml.cs",
+              "RelativeDocumentMoniker": "demo13_03\\AddOrEditWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\AddOrEditWindow.axaml.cs",
+              "RelativeToolTip": "demo13_03\\AddOrEditWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T20:05:13.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\OrderWindow.axaml.cs",
+              "RelativeDocumentMoniker": "demo13_03\\OrderWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\OrderWindow.axaml.cs",
+              "RelativeToolTip": "demo13_03\\OrderWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T20:06:13.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddOrEditOrderWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\AddOrEditOrderWindow.axaml",
+              "RelativeDocumentMoniker": "demo13_03\\AddOrEditOrderWindow.axaml",
+              "ToolTip": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\AddOrEditOrderWindow.axaml",
+              "RelativeToolTip": "demo13_03\\AddOrEditOrderWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-23T20:28:58.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddOrEditOrderWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\AddOrEditOrderWindow.axaml.cs",
+              "RelativeDocumentMoniker": "demo13_03\\AddOrEditOrderWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\AddOrEditOrderWindow.axaml.cs",
+              "RelativeToolTip": "demo13_03\\AddOrEditOrderWindow.axaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAnwB4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T20:28:58.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
               "Title": "CatalogWindow.axaml.cs",
               "DocumentMoniker": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\CatalogWindow.axaml.cs",
               "RelativeDocumentMoniker": "demo13_03\\CatalogWindow.axaml.cs",
               "ToolTip": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\CatalogWindow.axaml.cs",
               "RelativeToolTip": "demo13_03\\CatalogWindow.axaml.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABwAAAAAAAAAAAAwwDQAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-23T20:10:05.966Z",
               "EditorCaption": ""
@@ -200,6 +175,30 @@
             {
               "$type": "Document",
               "DocumentIndex": 7,
+              "Title": "CatalogWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\CatalogWindow.axaml",
+              "RelativeDocumentMoniker": "demo13_03\\CatalogWindow.axaml",
+              "ToolTip": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\CatalogWindow.axaml",
+              "RelativeToolTip": "demo13_03\\CatalogWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-23T20:10:08.222Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\Models\\User.cs",
+              "RelativeDocumentMoniker": "demo13_03\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\Models\\User.cs",
+              "RelativeToolTip": "demo13_03\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T22:35:00.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "Order.cs",
               "DocumentMoniker": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\Models\\Order.cs",
               "RelativeDocumentMoniker": "demo13_03\\Models\\Order.cs",
@@ -207,12 +206,11 @@
               "RelativeToolTip": "demo13_03\\Models\\Order.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T20:48:20.385Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-23T20:48:20.385Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "MainWindow.axaml.cs",
               "DocumentMoniker": "C:\\Users\\sokol\\source\\repos\\demo13_03\\demo13_03\\MainWindow.axaml.cs",
               "RelativeDocumentMoniker": "demo13_03\\MainWindow.axaml.cs",
@@ -220,8 +218,7 @@
               "RelativeToolTip": "demo13_03\\MainWindow.axaml.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T20:14:58.421Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-23T20:14:58.421Z"
             },
             {
               "$type": "Document",
@@ -233,8 +230,7 @@
               "RelativeToolTip": "demo13_03\\Models\\Category.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T20:04:57.122Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-23T20:04:57.122Z"
             },
             {
               "$type": "Document",
@@ -246,8 +242,7 @@
               "RelativeToolTip": "demo13_03\\Models\\DbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T20:05:15.284Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-23T20:05:15.284Z"
             },
             {
               "$type": "Document",
@@ -259,8 +254,7 @@
               "RelativeToolTip": "demo13_03\\Models\\Product.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-23T20:05:01.101Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-23T20:05:01.101Z"
             }
           ]
         }

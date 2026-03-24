@@ -26,6 +26,7 @@ public partial class AddOrEditWindow : Window
         _product = product;
         context = new DbContext1();
         DataContext = product;
+        FioTxt.Text = user.Fio;
         if (product.ProductId > 0)
         {
             IdTxt.IsVisible = true;

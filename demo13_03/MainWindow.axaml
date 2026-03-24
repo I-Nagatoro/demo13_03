@@ -12,18 +12,18 @@
     <StackPanel>
         <StackPanel VerticalAlignment="Center"
                     HorizontalAlignment="Center"
-                    Spacing="10"
+                    Spacing="7"
                     Orientation="Vertical">
 		        <TextBlock Text="Добро пожаловать!"
                            FontSize="30"
                            FontWeight="Bold"/>
-                <TextBlock Text="Login"
+                <TextBlock Text="Логин"
                            Width="200"/>
-                <TextBox Watermark="Login"
+                <TextBox Watermark="Логин"
                          Width="200"
                          HorizontalAlignment="Center"
                          Text="{Binding Login}"/>
-                <TextBlock Text="Password"
+                <TextBlock Text="Пароль"
                            Width="200"/>
                 <TextBox Watermark="********"
                          Width="200"

@@ -4,7 +4,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         mc:Ignorable="d" d:DesignWidth="900" d:DesignHeight="600"
         Width="900"
-        Height="600"
+        SizeToContent="Height"
         Icon="Assets/Icon.ico"
         x:Class="demo13_03.CatalogWindow"
         x:CompileBindings="False"
@@ -17,22 +17,26 @@
 		  <ComboBox PlaceholderText="По кол-ву на складе"
                     Width="200"
                     Name="CountWHBox"
+                    IsVisible="False"
                     SelectionChanged="CountWHBox_SelectionChanged">
             <ComboBoxItem Content="По возрастанию"/>
             <ComboBoxItem Content="По убыванию"/>
           </ComboBox>
 		  <ComboBox Name="SupBox"
                     Width="200"
+                    IsVisible="False"
                     PlaceholderText="По поставщику"
                     SelectionChanged="SupBox_SelectionChanged"/>
-          <TextBlock Name="usernameTxt"/>
+          <TextBlock Name="usernameTxt"
+                     IsVisible="False"/>
       </StackPanel>
       <TextBox Width="250"
                HorizontalAlignment="Center"
                Margin="0,5,0,10"
                Watermark="Поиск..."
                Name="SearchTxt"
-               KeyUp="Search_KeyUp"/>
+               KeyUp="Search_KeyUp"
+               IsVisible="False"/>
 	  <ListBox ItemsSource="{Binding Products}"
                Width="850"
                Height="420"
@@ -109,9 +113,13 @@
                   Orientation="Horizontal"
                   HorizontalAlignment="Center">
           <Button Content="Заказы"
-                  Click="OrderClick"/>
+                  Click="OrderClick"
+                  Name="OrderBtn"
+                  IsVisible="False"/>
           <Button Content="Добавить товар"
-                  Click="Add_Product"/>
+                  Click="Add_Product"
+                  IsVisible="False"
+                  Name="AddBtn"/>
 		  <Button Content="Выход"
                   Click="Exit_Click"/>
       </StackPanel>

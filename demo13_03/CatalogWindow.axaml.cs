@@ -39,6 +39,30 @@ public partial class CatalogWindow : Window
         DataContext = new { Products = _products };
         usernameTxt.Text = user.Fio;
         _user = user;
+
+        if (user.RoleId == 3)
+        {
+            usernameTxt.IsVisible = true;
+        }
+        if (user.RoleId == 2)
+        {
+            usernameTxt.IsVisible = true;
+            CountWHBox.IsVisible = true;
+            SupBox.IsVisible = true;
+            SearchTxt.IsVisible = true;
+            OrderBtn.IsVisible = true;
+        }
+        if(user.RoleId == 1)
+        {
+            usernameTxt.IsVisible = true;
+            CountWHBox.IsVisible = true;
+            SupBox.IsVisible = true;
+            SearchTxt.IsVisible = true;
+            OrderBtn.IsVisible = true;
+            AddBtn.IsVisible = true;
+        }
+
+
         LoadSuppliers();
     }
 

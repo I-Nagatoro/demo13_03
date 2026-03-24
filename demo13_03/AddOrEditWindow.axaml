@@ -4,7 +4,7 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         mc:Ignorable="d" d:DesignWidth="445" d:DesignHeight="535"
         Icon="Assets/Icon.png"
-        Height="535"
+        SizeToContent="Height"
         Width="445"
         x:Class="demo13_03.AddOrEditWindow"
         x:CompileBindings="False"
@@ -21,6 +21,9 @@
                    Width="200"
                    Height="200"/>
           </Border>
+          <TextBlock Text="{Binding UserName}"
+                     HorizontalAlignment="Center"
+                     Name="FioTxt"/>
           <Button Content="Изменить изображение"
                   HorizontalAlignment="Center"
                   HorizontalContentAlignment="Center"
@@ -98,7 +101,8 @@
               <Button Content="Отменить изменения"
                       HorizontalAlignment="Center"
                       HorizontalContentAlignment="Center"
-                      Click="BackClick"/>
+                      Click="BackClick"
+                      Margin="0,0,0,10"/>
           </StackPanel>
       </StackPanel>
   </StackPanel>

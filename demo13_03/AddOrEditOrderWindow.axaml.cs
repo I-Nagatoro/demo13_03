@@ -28,7 +28,7 @@ public partial class AddOrEditOrderWindow : Window
         context = new DbContext1();
         _user = user;
         _isNew = order == null || order.OrderId == 0;
-
+        FioTxt.Text = user.Fio;
        
         _order = order ?? new Order
         {
@@ -56,7 +56,7 @@ public partial class AddOrEditOrderWindow : Window
 
     private string GenerateCode()
     {
-        return $"ORD-{DateTime.Now:yyyyMMdd}-{new Random().Next(1000, 9999)}";
+        return $"{new Random().Next(1000, 9999)}";
     }
 
     private async void SaveClick(object? sender, RoutedEventArgs e)

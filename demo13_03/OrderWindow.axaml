@@ -4,12 +4,16 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="460"
         Width="800"
-        Height="460"
+        SizeToContent="Height"
         Icon="Assets/Icon.png"
         x:Class="demo13_03.OrderWindow"
         x:CompileBindings="False"
         Title="Список заказов">
   <StackPanel>
+      <TextBlock Name="FioTxt"
+                 HorizontalAlignment="Center"
+                 VerticalAlignment="Center"
+                 />
 	  <ListBox Margin="10"
                CornerRadius="15"
                Height="400"
@@ -26,12 +30,7 @@
                               Padding="10">
 						  <StackPanel Width="600">
 							  <TextBlock Text="{Binding OrderId}"/>
-							  <ComboBox Width="200"
-                                        DisplayMemberBinding="{Binding StatusName}"
-                                        ItemsSource="{Binding $parent[Window].DataContext.allStatus}"
-                                        SelectedValue="{Binding StatusId}"
-                                        SelectionChanged="StatusUpdateClick"
-                                        SelectedValueBinding="{Binding StatusId}"/>
+							  <TextBlock Text="{Binding Status.StatusName}"/>
 							  <TextBlock Text="{Binding Pvz.PvzAddress}"/>
 							  <TextBlock Text="{Binding DateOrder}"/>
                           </StackPanel>
@@ -53,12 +52,15 @@
 		  <Button Content="Добавить заказ"
                   HorizontalAlignment="Center"
                   Click="AddOrderClick"
-                  Margin="10,0,0,0"/>
+                  Margin="10,0,0,0"
+                  Name="AddOrderBtn"
+                  IsVisible="False"/>
           <Button Content="Назад"
                   Click="BackClick"/>
           <Image Width="30"
                  Height="30"
-                 Source="Assets/Icon.png"/>
+                 Source="Assets/Icon.png"
+                 Margin="0,0,0,10"/>
       </StackPanel>
   </StackPanel>
 </Window>

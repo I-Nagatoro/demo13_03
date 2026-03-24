@@ -4,13 +4,15 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         mc:Ignorable="d" d:DesignWidth="320" d:DesignHeight="310"
         Width="320"
-        Height="310"
+        SizeToContent="Height"
         x:Class="demo13_03.AddOrEditOrderWindow"
         x:CompileBindings="False"
         Icon="Assets/Icon.png"
         Title="Окно добавления/редактирования заказа">
   <StackPanel Margin="10" HorizontalAlignment="Left"
               Spacing="5">
+      <TextBlock Name="FioTxt"
+                 HorizontalAlignment="Center"/>
       <TextBlock Text="Статус заказа"/>
       <ComboBox Width="300"
                 Name="StatusBox"

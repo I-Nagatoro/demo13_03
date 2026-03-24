@@ -22,6 +22,12 @@ public partial class OrderWindow : Window
         context = new DbContext1();
         _user = user;
         DataContext = new { Orders = context.Orders.Include(x => x.Pvz).Include(x => x.Status).ToList(), allStatus = context.Statuses.ToList() };
+
+        if (user.RoleId == 1)
+        {
+            AddOrderBtn.IsVisible = true;
+        }
+        FioTxt.Text = user.Fio;
     }
 
 
